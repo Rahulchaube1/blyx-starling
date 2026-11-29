@@ -6,6 +6,9 @@ Estimate resource capacity and actual occupied time from a booking schedule. Thi
 
 Summing all booking durations double-counts overlap. Measure occupied time separately from peak resource demand. [PostgreSQL, range types](https://www.postgresql.org/docs/current/rangetypes.html)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-starling](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-starling.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-starling)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-starling** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-starling-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/starling#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-starling-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-starling-starter-0.1.0.zip)
