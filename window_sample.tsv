@@ -1,0 +1,3 @@
+trace_id	capacity	ends	starts
+request-42	1.0	4,5,7	0,2,4
+request-42	1.0	3,5	1,3
